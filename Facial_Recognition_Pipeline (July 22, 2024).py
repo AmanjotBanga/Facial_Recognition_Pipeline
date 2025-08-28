@@ -1,4 +1,6 @@
+##Amanjot B
 ##Live Facial Recognition Pipeline with DeepFace
+##Remember to upload a picture of yourself into your folder and then it will recognize your live face always with the reference image.
 
 import threading
 
@@ -58,6 +60,7 @@ while True:
 cv2.destroyAllWindows() #close
 
 ##install opencv-python deepface
+
 
 
 
